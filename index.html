@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;450;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
 
@@ -72,10 +72,8 @@
     <div class="hero-actions reveal">
       <a class="btn btn-primary" href="#projects">See my work</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/mannmitrhal/" target="_blank" rel="noopener">LinkedIn</a>
-      <!-- EDIT: to enable the CV button, drop your final PDF into assets/cv/
-           as Mannmit-Rhal-CV.pdf, then remove the comment markers around the link below.
-      <a class="btn btn-ghost" href="assets/cv/Mannmit-Rhal-CV.pdf" target="_blank" rel="noopener">Download CV</a>
-      -->
+      <!-- Points at cv.pdf in the site root. Upload the file there to make this work. -->
+      <a class="btn btn-primary" href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
     </div>
   </div>
   <div class="hero-fade" aria-hidden="true"></div>
@@ -108,9 +106,9 @@
           a sales dashboard, or the framing of a film scene I've watched three times.
         </p>
         <div class="fact-row reveal">
-          <div class="fact"><span class="fact-num">First</span><span class="fact-label">predicted class honours</span></div>
-          <div class="fact"><span class="fact-num">10 / 700+</span><span class="fact-label">selected for Singapore delegation</span></div>
-          <div class="fact"><span class="fact-num">2027</span><span class="fact-label">graduating class</span></div>
+          <div class="fact"><span class="fact-num">First</span> <span class="fact-label">predicted class honours</span></div>
+          <div class="fact"><span class="fact-num">20 / 700+</span> <span class="fact-label">selected for Singapore delegation</span></div>
+          <div class="fact"><span class="fact-num">2027</span> <span class="fact-label">graduating class</span></div>
         </div>
       </div>
     </div>
@@ -141,12 +139,26 @@
     </article>
 
     <article class="xp reveal">
+      <div class="xp-when">Oct 2025 – Present</div>
+      <div class="xp-body">
+        <h3>Course Representative</h3>
+        <p class="xp-org">University of Westminster Students' Union · London (Hybrid)</p>
+        <ul>
+          <li>Represent the BSc FinTech with Data Analytics cohort and act as the link between students and academic staff.</li>
+          <li>Talk to students about lectures, coursework, deadlines and the overall learning experience, then pick out the issues that keep coming up.</li>
+          <li>Raise those issues at course rep meetings with a possible fix, not just the problem, and keep students updated on what changes.</li>
+          <li>Try to make sure every student gets a fair say, including the ones who wouldn't normally speak up.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="xp reveal">
       <div class="xp-when">May 2025 – Present</div>
       <div class="xp-body">
         <h3>Sales Assistant</h3>
         <p class="xp-org">Oysho, Inditex Group · London, UK</p>
         <ul>
-          <li>Handled multi-channel customer transactions through peak trading, with consultative upselling contributing an estimated 10–15% uplift in average basket value.</li>
+          <li>Serve customers through busy shifts, answer questions and resolve complaints, and help with multi-channel transactions.</li>
           <li>Monitored daily sales dashboards and stock reports across 8+ product categories, flagging low-stock lines to reduce stockout risk on high-turnover SKUs.</li>
           <li>Used sales performance data to inform weekly floor layouts, a small but real link between commercial analytics and what customers actually see.</li>
         </ul>
@@ -175,8 +187,8 @@
           Line, then modelled return forecasts (ARIMA) and volatility persistence (GARCH) for NVIDIA and Barclays.
         </p>
         <p class="project-finding">
-          Key finding: NVIDIA carried the highest beta (~1.8–2.0) and volatility persistence in the group,
-          with an annualised return near 65% over the study window.
+          Key finding: NVIDIA had the highest beta (about 2.0) and the highest annualised return, 62.4% from
+          September 2024 to September 2025. Its volatility also lasted longer than Barclays' did.
         </p>
         <div class="tags">
           <span>Python</span><span>statsmodels</span><span>CAPM</span><span>GARCH</span>
@@ -235,13 +247,13 @@
         </div>
         <h3>Westminster Working Cultures: International Delegate</h3>
         <p>
-          One of 10 students selected from a field of 700+ applicants for a competitive business
+          One of 20 students selected from 700+ applicants for a competitive business
           immersion in Singapore's financial district. Met professionals across asset management,
           consulting, and fintech; attended sessions on capital markets, investment strategy, and
           cross-border risk; and gained first-hand exposure to how regionally active firms evaluate
           talent, deal flow, and market opportunity.
         </p>
-        <span class="badge">10 of 700+ applicants</span>
+        <span class="badge">20 of 700+ applicants</span>
       </article>
 
       <article class="programme reveal">
@@ -262,7 +274,7 @@
       <article class="programme reveal">
         <div class="programme-top">
           <span class="programme-place">London</span>
-          <span class="programme-date">June 2026</span>
+          <span class="programme-date">July 2026</span>
         </div>
         <h3>Habib Bank AG Zurich: AgilePM Foundation Scholarship</h3>
         <p>
@@ -277,6 +289,33 @@
         </p>
         <span class="badge">Scholarship recipient</span>
       </article>
+    </div>
+
+    <!-- CERTIFICATIONS: one .cert card each. -->
+    <div class="cert-block" id="certifications">
+      <p class="section-label reveal">Certifications</p>
+      <div class="cert-grid">
+        <article class="cert reveal">
+          <h3>AgilePM® v3 Foundation</h3>
+          <p class="cert-issuer">APMG International</p>
+          <p class="cert-date">Jul 2026</p>
+        </article>
+        <article class="cert reveal">
+          <h3>Analyzing and Visualizing Data with Microsoft Power BI</h3>
+          <p class="cert-issuer">Simplilearn</p>
+          <p class="cert-date">Jul 2026</p>
+        </article>
+        <article class="cert reveal">
+          <h3>McKinsey.org Forward Program</h3>
+          <p class="cert-issuer">McKinsey &amp; Company</p>
+          <p class="cert-date">Jun 2026</p>
+        </article>
+        <article class="cert reveal">
+          <h3>Bloomberg Market Concepts</h3>
+          <p class="cert-issuer">Bloomberg</p>
+          <p class="cert-date">Feb 2025</p>
+        </article>
+      </div>
     </div>
   </div>
 </section>
@@ -299,17 +338,22 @@
           Modelling, Financial Data Analysis, and Statistics for Data Science.</p>
         </article>
         <article class="edu reveal">
-          <div class="edu-when">2024</div>
+          <div class="edu-when">2023 – 2024</div>
           <h3>A-Level Equivalent</h3>
-          <p class="edu-org">DPGA · Mumbai, India</p>
+          <p class="edu-org">Radcliffe Schools · India</p>
           <p>Mathematics (A*) · Physics (A) · Chemistry (A)</p>
+        </article>
+        <article class="edu reveal">
+          <div class="edu-when">Completed 2022</div>
+          <h3>IGCSE</h3>
+          <p class="edu-org">Dr Pillai Global Academy · Mumbai, India</p>
         </article>
       </div>
 
       <div class="skills-col reveal">
         <div class="skill-group">
           <h4>Programming &amp; tools</h4>
-          <p>Python (Pandas, NumPy, Matplotlib) · Excel (regression, forecasting, pivot tables) · Yahoo Finance API · Bloomberg (academic) · Git</p>
+          <p>Python (Pandas, NumPy, Matplotlib) · Excel (regression, forecasting, pivot tables) · Power BI (certified) · Yahoo Finance API · Bloomberg (academic) · Git</p>
         </div>
         <div class="skill-group">
           <h4>Financial methods</h4>
@@ -358,6 +402,12 @@
         <p>Above everything, I'm a people person. Hanging out with friends and meeting new faces energises
         me, and I value the connections I build.</p>
       </article>
+      <article class="life-card reveal">
+        <span class="life-icon">❤️</span>
+        <h3>Volunteering</h3>
+        <p>From January to October 2025, I volunteered at a British Heart Foundation shop in London,
+        serving customers and helping raise money for heart research.</p>
+      </article>
     </div>
 
     <!-- PHOTO GALLERY: replace each .photo-slot with an <img>. Keep 3–6 for the nicest layout. -->
@@ -366,6 +416,34 @@
       <img src="assets/photos/tennis.jpg" alt="On the tennis court" class="photo-slot">
       <img src="assets/photos/travel.jpg" alt="Travelling" class="photo-slot">
       <img src="assets/photos/friends.jpg" alt="With friends" class="photo-slot">
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     THINGS I'VE PICKED UP: one card per LinkedIn post.
+============================================================= -->
+<section id="lessons" class="section">
+  <div class="container">
+    <p class="section-label reveal">Lessons</p>
+    <h2 class="section-title reveal">Things I've picked up along the way</h2>
+
+    <div class="lesson-grid">
+      <article class="programme reveal">
+        <h3>AgilePM scholarship, Habib Bank AG Zurich</h3>
+        <p class="project-finding">"Hearing a regulated bank's Chief Risk Officer talk about risk taught me more than any slide on the topic."</p>
+        <a href="https://lnkd.in/p/e3Yq_Y6s" class="text-link" target="_blank" rel="noopener">Read the post →</a>
+      </article>
+      <article class="programme reveal">
+        <h3>AnyFeast investor research</h3>
+        <p class="project-finding">"A list of 120 names is useless. A ranked list with a reason behind every name is something a founder can take into a pitch meeting."</p>
+        <a href="https://lnkd.in/p/ezjW4PMe" class="text-link" target="_blank" rel="noopener">Read the post →</a>
+      </article>
+      <article class="programme reveal">
+        <h3>Westminster Working Cultures, Singapore</h3>
+        <p class="project-finding">"Consistency beats intensity. Giving 90% every day beats giving 100% for two days."</p>
+        <a href="https://lnkd.in/p/eCMxv6Vc" class="text-link" target="_blank" rel="noopener">Read the post →</a>
+      </article>
     </div>
   </div>
 </section>
@@ -401,6 +479,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>

@@ -45,7 +45,7 @@ mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeM
 const revealEls = document.querySelectorAll('.reveal');
 
 // Stagger items that share a grid so they cascade in
-const groups = ['.project-grid', '.programme-grid', '.life-grid', '.gallery', '.fact-row', '.contact-details'];
+const groups = ['.project-grid', '.programme-grid', '.cert-grid', '.lesson-grid', '.life-grid', '.gallery', '.fact-row', '.contact-details'];
 revealEls.forEach(el => {
   const parent = el.closest(groups.join(','));
   if (parent) {
