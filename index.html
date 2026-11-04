@@ -6,7 +6,6 @@
 <title>Mannmit Rhal | FinTech & Data Analytics</title>
 <meta name="description" content="Mannmit Rhal, FinTech & Data Analytics student in London. Projects, experience, and a bit about me beyond the CV.">
 
-<!-- Favicon: 'M' monogram in deep emerald -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D6F54'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23F5F4EF' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,11 +15,6 @@
 </head>
 <body>
 
-<!-- ============================================================
-     NAVIGATION
-     To add/remove a section link, edit the list below AND make
-     sure the section id (e.g. id="projects") exists further down.
-============================================================= -->
 <div id="top"></div>
 <header class="nav">
   <nav class="nav-inner">
@@ -40,7 +34,6 @@
   </nav>
 </header>
 
-<!-- Mobile menu overlay -->
 <div class="mobile-menu" id="mobileMenu">
   <ul>
     <li><a href="#about">About</a></li>
@@ -55,9 +48,6 @@
 
 <main>
 
-<!-- ============================================================
-     HERO  —  EDIT: headline, intro line, and buttons here
-============================================================= -->
 <section class="hero">
   <div class="container">
     <p class="eyebrow reveal">FinTech &amp; Data Analytics · London</p>
@@ -72,17 +62,12 @@
     <div class="hero-actions reveal">
       <a class="btn btn-primary" href="#projects">See my work</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/mannmitrhal/" target="_blank" rel="noopener">LinkedIn</a>
-      <!-- Points at cv.pdf in the site root. Upload the file there to make this work. -->
       <a class="btn btn-primary" href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
     </div>
   </div>
   <div class="hero-fade" aria-hidden="true"></div>
 </section>
 
-<!-- ============================================================
-     ABOUT  —  EDIT: bio paragraphs + swap the photo placeholder
-     for <img src="assets/photos/your-photo.jpg" alt="Mannmit Rhal">
-============================================================= -->
 <section id="about" class="section">
   <div class="container">
     <p class="section-label reveal">About</p>
@@ -115,10 +100,6 @@
   </div>
 </section>
 
-<!-- ============================================================
-     EXPERIENCE  —  EDIT: each <article class="xp"> is one role.
-     Copy-paste a whole block to add a new one.
-============================================================= -->
 <section id="experience" class="section section-alt">
   <div class="container">
     <p class="section-label reveal">Experience</p>
@@ -130,10 +111,10 @@
         <h3>Market &amp; Sector Analyst</h3>
         <p class="xp-org">AnyFeast, AI meal-planning startup · Remote, UK</p>
         <ul>
-          <li>Screened 120+ potential angel investors with a consistent framework covering investor type, geography, sector, and stage fit.</li>
-          <li>Verified every shortlisted investor against primary sources, including company sites, Crunchbase, annual letters, and portfolio companies, then ranked them with a rationale, a key limitation, and a tailored opening line.</li>
-          <li>Wrote the market sentiment and sector analysis for the final report, correcting earlier unverified figures so the numbers held up to investor scrutiny.</li>
-          <li>Built a Top 5 priority framework and contributed to a 90-day roadmap supporting a £250,000 angel raise; delivered an 11-slide report and a 3-sheet investor tracker.</li>
+          <li>Led a four-person consulting team advising the startup on a £250,000 angel raise. I coordinated the team's work and built the deliverables: an 11-slide client report and a 3-sheet investor tracker.</li>
+          <li>Screened 120+ potential investors against the client's criteria (investor type, geography, sector and stage), then verified every shortlisted name against primary sources, including company sites, Crunchbase, annual letters and portfolio companies.</li>
+          <li>Ranked a Top 5 shortlist with a rationale, a key limitation and a tailored opening line for each, and presented it to the founder with a 90-day roadmap.</li>
+          <li>Wrote the market sentiment analysis and ran a quality audit on the final report, correcting data inaccuracies so the numbers held up to investor scrutiny.</li>
         </ul>
       </div>
     </article>
@@ -167,10 +148,6 @@
   </div>
 </section>
 
-<!-- ============================================================
-     PROJECTS  —  EDIT: each card is one project.
-     Change the href="#" links to your GitHub repo / live demo URLs.
-============================================================= -->
 <section id="projects" class="section">
   <div class="container">
     <p class="section-label reveal">Projects</p>
@@ -178,7 +155,7 @@
 
     <div class="project-grid">
       <article class="project reveal">
-        <div class="project-meta">Python · Group Project · Dec 2025</div>
+        <div class="project-meta">Python · Group project of 4 · Dec 2025</div>
         <h3>Security Market Line &amp; Volatility Forecasting</h3>
         <p>
           My contribution to a 4-person Computational Finance &amp; Business Analytics group project analysing
@@ -187,8 +164,9 @@
           Line, then modelled return forecasts (ARIMA) and volatility persistence (GARCH) for NVIDIA and Barclays.
         </p>
         <p class="project-finding">
-          Key finding: NVIDIA had the highest beta (about 2.0) and the highest annualised return, 62.4% from
-          September 2024 to September 2025. Its volatility also lasted longer than Barclays' did.
+          Key finding: NVIDIA had the highest beta (about 2.0) and the highest annual return, 62.4% from
+          September 2024 to September 2025, and its volatility lasted longer than Barclays'. Short-run returns
+          proved hard to forecast, while the volatility models were far more useful for managing risk.
         </p>
         <div class="tags">
           <span>Python</span><span>statsmodels</span><span>CAPM</span><span>GARCH</span>
@@ -208,8 +186,9 @@
           forecasting using moving averages and MAE/MSE error metrics.
         </p>
         <p class="project-finding">
-          Key finding: diagnostics exposed the limits of a small predictor set for explaining GDP growth,
-          a lesson in model specification and diagnostic testing rather than an inflated fit.
+          Key finding: across 83 quarters (2004 to 2025), inflation, unemployment, interest rates and debt-to-GDP
+          explained under 5% of GDP growth (R² ≈ 0.05). So I concluded the model shouldn't be used as a standalone
+          forecast and recommended pairing it with scenario analysis and stress testing.
         </p>
         <div class="tags">
           <span>Excel</span><span>Regression</span><span>Hypothesis Testing</span><span>Time Series</span>
@@ -227,9 +206,6 @@
   </div>
 </section>
 
-<!-- ============================================================
-     SELECTED PROGRAMMES  —  EDIT: one card per programme.
-============================================================= -->
 <section id="programmes" class="section section-alt">
   <div class="container">
     <p class="section-label reveal">Selected programmes</p>
@@ -291,7 +267,6 @@
       </article>
     </div>
 
-    <!-- CERTIFICATIONS: one .cert card each. -->
     <div class="cert-block" id="certifications">
       <p class="section-label reveal">Certifications</p>
       <div class="cert-grid">
@@ -320,9 +295,6 @@
   </div>
 </section>
 
-<!-- ============================================================
-     EDUCATION + SKILLS
-============================================================= -->
 <section id="education" class="section">
   <div class="container">
     <p class="section-label reveal">Education &amp; skills</p>
@@ -338,8 +310,8 @@
           Modelling, Financial Data Analysis, and Statistics for Data Science.</p>
         </article>
         <article class="edu reveal">
-          <div class="edu-when">2023 – 2024</div>
-          <h3>A-Level Equivalent</h3>
+          <div class="edu-when">Jul 2022 – Mar 2024</div>
+          <h3>Engineering</h3>
           <p class="edu-org">Radcliffe Schools · India</p>
           <p>Mathematics (A*) · Physics (A) · Chemistry (A)</p>
         </article>
@@ -353,7 +325,7 @@
       <div class="skills-col reveal">
         <div class="skill-group">
           <h4>Programming &amp; tools</h4>
-          <p>Python (Pandas, NumPy, Matplotlib) · Excel (regression, forecasting, pivot tables) · Power BI (certified) · Yahoo Finance API · Bloomberg (academic) · Git</p>
+          <p>Python (Pandas, NumPy, Matplotlib, statsmodels) · Excel (regression, forecasting, pivot tables) · Power BI (certified) · Yahoo Finance API · Bloomberg (academic) · Git</p>
         </div>
         <div class="skill-group">
           <h4>Financial methods</h4>
@@ -361,17 +333,13 @@
         </div>
         <div class="skill-group">
           <h4>Statistics</h4>
-          <p>Regression diagnostics (Breusch-Pagan, Durbin-Watson) · Significance testing · Forecasting · Data validation</p>
+          <p>Regression diagnostics (Durbin-Watson, multicollinearity, residual analysis) · Significance testing · Forecasting (ARIMA, GARCH, moving averages) · Data validation</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============================================================
-     OFF THE CLOCK  —  EDIT: hobbies + photo gallery.
-     Swap any .photo-slot for an <img src="assets/photos/...">.
-============================================================= -->
 <section id="life" class="section section-alt">
   <div class="container">
     <p class="section-label reveal">Off the clock</p>
@@ -410,7 +378,6 @@
       </article>
     </div>
 
-    <!-- PHOTO GALLERY: replace each .photo-slot with an <img>. Keep 3–6 for the nicest layout. -->
     <div class="gallery reveal">
       <img src="assets/photos/drums.jpg" alt="At a concert" class="photo-slot">
       <img src="assets/photos/tennis.jpg" alt="On the tennis court" class="photo-slot">
@@ -420,9 +387,6 @@
   </div>
 </section>
 
-<!-- ============================================================
-     THINGS I'VE PICKED UP: one card per LinkedIn post.
-============================================================= -->
 <section id="lessons" class="section">
   <div class="container">
     <p class="section-label reveal">Lessons</p>
@@ -448,15 +412,12 @@
   </div>
 </section>
 
-<!-- ============================================================
-     CONTACT
-============================================================= -->
 <section id="contact" class="section section-contact">
   <div class="container">
     <p class="section-label reveal">Contact</p>
     <h2 class="contact-title reveal">Let's talk.</h2>
     <p class="contact-sub reveal">
-      Open to internships and opportunities in finance, fintech and data.
+      Open to internships and graduate roles in finance, fintech and data.
       If you think we'd work well together, I'd love to hear from you.
     </p>
     <div class="hero-actions reveal">
