@@ -50,7 +50,7 @@ revealEls.forEach(el => {
   const parent = el.closest(groups.join(','));
   if (parent) {
     const siblings = Array.from(parent.children).filter(c => c.classList.contains('reveal'));
-    el.style.transitionDelay = `${siblings.indexOf(el) * 0.08}s`;
+    el.style.transitionDelay = `${Math.min(siblings.indexOf(el), 5) * 0.05}s`;
   }
 });
 
